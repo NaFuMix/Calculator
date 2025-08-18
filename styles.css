@@ -57,10 +57,12 @@ button:hover{
     
 }
 .dropdown-container {
-    display: inline-block;
+    display: flex;
+    justify-content: start;
+    align-items: center;
     position: relative;
-    left: -120px;
     margin-bottom: 35px;
+    margin-left: 5vw;
 }
 
 select {
@@ -78,9 +80,10 @@ select {
 
 .dropdown-container::after {
     content: '▼';
-    position: absolute;
-    right: 12px;
+    display: inline-block;
+    left: 18%;
     top: 50%;
+    position: absolute;
     transform: translateY(-50%);
     pointer-events: none;
     font-size: 12px;
