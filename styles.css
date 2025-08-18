@@ -43,7 +43,7 @@ button{
     background-color: rgb(218, 189, 23);
     border-color: transparent;
     border-radius: 8px;
-    font-size: 20px;
+    font-size: 2vmax;
     font-family: sans-serif;
     text-align: center;
     margin-top: -10px;
@@ -57,12 +57,9 @@ button:hover{
     
 }
 .dropdown-container {
-    display: flex;
-    justify-content: start;
-    align-items: center;
+    display: inline-block;
     position: relative;
     margin-bottom: 35px;
-    margin-left: 5vw;
 }
 
 select {
@@ -80,8 +77,7 @@ select {
 
 .dropdown-container::after {
     content: '▼';
-    display: inline-block;
-    left: 18%;
+    right: 15px;
     top: 50%;
     position: absolute;
     transform: translateY(-50%);
