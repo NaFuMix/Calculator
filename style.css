@@ -1,14 +1,14 @@
 body{
     background-color: black;
     font-family:sans-serif;
-    margin: 150px;
-    font-size: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 .box{
     position: relative;
-    width: 100%;
-    max-width: 400px;
-    height: 280px;
+    width: 30vw;
+    height: 38vh;
     border-radius: 50px;
     padding-top: 30px;
     padding-bottom: 30px;
@@ -24,9 +24,8 @@ body{
     text-shadow: 2px 2px 5px rgb(218, 189, 23);
 }
 input{
-    width: 100%;
-    max-width: 300px;
-    height: 40px;
+    width: 20vw;
+    height: 6vh;
     font-size: 20px;
     color: rgb(218, 189, 23);
     text-align: center;
@@ -39,9 +38,8 @@ input:hover{
     border: yellow solid;
 }
 button{
-    width: 100%;
-    max-width: 200px;
-    height: 50px;
+    width: 20vw;
+    height: 7vh;
     background-color: rgb(218, 189, 23);
     border-color: transparent;
     border-radius: 8px;
@@ -50,15 +48,14 @@ button{
     text-align: center;
     margin-top: -10px;
     margin-bottom: 50px;
+    transition: 750ms;
 }
 button:hover{
-    border: white solid 1px;
+    border: white solid 2px;
+    width: 20.5vw;
+    height: 7.5vh;
+    
 }
-body {
-    background-color: #181818; /* dark background */
-    font-family: sans-serif;
-}
-
 .dropdown-container {
     display: inline-block;
     position: relative;
@@ -95,6 +92,7 @@ select:hover {
 }
 
 .result{
+    
     color: rgb(218, 189, 23);
     text-shadow: 2px 2px 5px rgb(218, 189, 23);
 }
